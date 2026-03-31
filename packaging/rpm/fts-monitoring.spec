@@ -14,7 +14,7 @@ Requires:   mod_ssl
 Requires:   python3
 Requires:   python%{python3_pkgversion}-mysqlclient
 Requires:   python%{python3_pkgversion}-decorator
-Requires:   python%{python3_pkgversion}-django
+Requires:   python%{python3_pkgversion}-django4.2
 Requires:   python%{python3_pkgversion}-mod_wsgi
 
 %description
