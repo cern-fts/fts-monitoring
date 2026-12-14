@@ -1,12 +1,12 @@
 Name:       fts-monitoring
-Version:    3.14.3
+Version:    3.14.4
 Release:    1%{?dist}
 BuildArch:  noarch
 Summary:    FTS3 Web Application for monitoring
 Group:      Applications/Internet
 License:    ASL 2.0
 URL:        https://fts.web.cern.ch/
-# wget https://gitlab.cern.ch/fts/fts-monitoring/repository/archive.tar.gz?ref=v3.14.3 -O fts-monitoring-3.14.3.tar.gz
+# wget https://gitlab.cern.ch/fts/fts-monitoring/repository/archive.tar.gz?ref=v3.14.4 -O fts-monitoring-3.14.4.tar.gz
 Source0:    %{name}-%{version}.tar.gz
 
 Requires:   httpd
@@ -104,6 +104,10 @@ exit 0
 %files selinux
 
 %changelog
+* Mon Dec 14 2026 Mihai Patrascoiu <mihai.patrascoiu@cern.ch> - 3.14.4-1
+- New upstream release
+- Security tightening of the Apache headers
+
 * Fri Jul 24 2026 Mihai Patrascoiu <mihai.patrascoiu@cern.ch> - 3.14.3-1
 - New upstream release
 - Update Django depedency to Django4.2
